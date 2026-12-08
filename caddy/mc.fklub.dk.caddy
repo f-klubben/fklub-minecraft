@@ -1,0 +1,11 @@
+mc.fklub.dk {
+	import site
+	# No login import: the player's browser has to reach the callback from wherever it is.
+	# /callback is the OpenID redirect; everything else is just the server address.
+	handle /callback {
+		reverse_proxy 127.0.0.1:8724
+	}
+	handle {
+		respond "F-klubben Minecraft: mc.fklub.dk:25565 (Java Edition 26.3)"
+	}
+}
