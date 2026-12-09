@@ -8,6 +8,7 @@ install -d -m 755 "$PROJECT"
 install -m 644 "$SRC/compose.yml" "$PROJECT/compose.yml"
 install -m 644 "$SRC/README.md" "$PROJECT/README.md"
 install -m 755 "$SRC/backup.sh" "$PROJECT/backup.sh"
+install -m 755 "$SRC/update.sh" "$PROJECT/update.sh"
 
 install -d -m 755 /srv/minecraft
 chown 1031:1032 /srv/minecraft
