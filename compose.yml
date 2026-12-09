@@ -19,6 +19,8 @@ services:
       - EULA=TRUE
       - TYPE=FABRIC
       - VERSION=26.3
+      # Only used when the world does not exist yet; seed 1 spawns in a forest.
+      - SEED=1
       - INIT_MEMORY=1G
       - MEMORY=1G
       - USE_AIKAR_FLAGS=true

@@ -18,6 +18,11 @@ On the host, one script fetches the newest release, replaces the jar in
 sudo sh /srv/infra/projects/minecraft/update.sh
 ```
 
-It reads `GITHUB_TOKEN` from `/etc/minecraft/minecraft.env`, which needs read
-access to the private `f-klubben/fabric-openid` releases.
+## World
+
+Seed 1, because its spawn is inside a forest. The spawn square is levelled by
+hand to grass at y=73 over 33×33 blocks with stone below, world spawn at
+`160,74,160`, and the border is 10000 blocks wide (radius 5000) centred on it.
+`SEED` in compose only matters when the world is created from scratch.
+
 
